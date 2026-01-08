@@ -42,11 +42,11 @@ The Power BI dashboard includes:
 ## ▶️ How to Run
 1. Clone the repository
 ```bash
-- git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/your-username/your-repo-name.git
 ```
 2. Install required Python libraries
 ```bash
-- pip install pandas numpy matplotlib seaborn psycopg2
+pip install pandas numpy matplotlib seaborn psycopg2
 ```
 3. Run the Python scripts for data loading, cleaning, and EDA
 4. Set up a PostgreSQL database and execute the provided SQL queries
